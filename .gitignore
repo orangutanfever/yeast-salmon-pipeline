@@ -1,0 +1,7 @@
+*.fastq
+*.fa
+*.fa.gz
+*.sra
+output/
+logs/
+*_index/
